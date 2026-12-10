@@ -1,0 +1,27 @@
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:10px 20px;background:var(--paper);border-bottom:1px solid var(--rule)}
+.brand{font:800 1.5rem var(--f-head);text-decoration:none;color:var(--ink);display:flex;flex-direction:column;line-height:1;flex:none}
+.brand span{font:600 .75rem var(--f-body);color:var(--ink-soft);margin-top:3px}
+.jump{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+.jump a{white-space:nowrap;text-decoration:none;color:var(--ink-soft);padding:6px 10px;border-radius:6px;font-weight:600;font-size:.95rem}
+.jump a:hover{background:var(--rule);color:var(--ink)}
+
+/* the notebook page: ruled lines + red margin */
+.sheet{max-width:1080px;margin:0 auto;padding:0 20px 80px 28px;position:relative;
+  background:repeating-linear-gradient(to bottom,transparent 0 31px,var(--rule) 31px 32px)}
+.sheet::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--margin)}
+.hero{padding:56px 0 28px;background:var(--paper);margin:0 -20px 0 -8px;padding-left:28px;padding-right:20px}
+.hero h1{font-size:clamp(2.1rem,6vw,4rem);font-weight:800;max-width:15ch}
+.lead{margin-top:14px;max-width:52ch;color:var(--ink-soft);font-size:1.15rem}
+
+.block{margin-top:44px}
+.block-head{display:flex;align-items:baseline;gap:12px;background:var(--paper);padding:6px 0;margin-bottom:14px;width:fit-content;padding-right:16px}
+.block-head h2{font-size:1.7rem;font-weight:700}
+.block-head small{color:var(--ink-soft);font-weight:600}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.rows{display:grid;gap:10px}
+.foot{border-top:1px solid var(--rule);padding:24px 20px;text-align:center;color:var(--ink-soft);font-size:.95rem}
+@media (max-width:640px){
+  .top{flex-direction:column;align-items:flex-start;gap:6px}
+  .jump{max-width:100%}
+  .hero{padding-top:36px}
+}
