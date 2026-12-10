@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shikshaa Desk – Education orders, worksheets and routines</title>
+<meta name="description" content="Search government education orders, news, student worksheets, test papers and class routines in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Shikshaa Desk home">
+    <span class="brand-mark" aria-hidden="true">শ</span>
+    <span>Shikshaa Desk</span>
+  </a>
+  <nav aria-label="Primary">
+    <a href="#results">Browse</a>
+    <a href="#how">How it works</a>
+    <a href="#contact">Help</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hero-kicker">Orders, worksheets and routines, all searchable</p>
+    <h1>Find the notice before the bell rings.</h1>
+    <form class="search" role="search" onsubmit="return false">
+      <label for="q" class="sr">Search education resources</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Try “class 8 science worksheet” or “exam routine”">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <div class="quick" aria-label="Quick searches">
+      <span>Popular:</span>
+      <button type="button" data-q="routine">Exam routine</button>
+      <button type="button" data-q="holiday">Holiday order</button>
+      <button type="button" data-q="mathematics">Mathematics</button>
+      <button type="button" data-q="scholarship">Scholarship</button>
+    </div>
+  </section>
+
+  <section class="board" id="results" aria-labelledby="results-h">
+    <h2 id="results-h" class="sr">Search results</h2>
+
+    <div class="controls">
+      <div class="tabs" role="tablist" aria-label="Resource type" id="tabs"></div>
+      <div class="selects">
+        <label>Class
+          <select id="cls">
+            <option value="all">All classes</option>
+            <option>Class 1–5</option><option>Class 6–8</option>
+            <option>Class 9–10</option><option>Class 11–12</option>
+            <option>All</option>
+          </select>
+        </label>
+        <label>Sort
+          <select id="sort">
+            <option value="new">Newest first</option>
+            <option value="old">Oldest first</option>
+            <option value="az">Title A–Z</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <h3>No match for that search</h3>
+      <p>Check the spelling, remove a filter, or search a single word such as “routine”.</p>
+      <button type="button" id="reset" class="btn">Clear search and filters</button>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <h2>Three steps to the right document</h2>
+    <ol>
+      <li><strong>Search or pick a type.</strong> Orders, news, worksheets, test papers and routines each have their own tab.</li>
+      <li><strong>Narrow by class.</strong> Results update as you type, so there is no search button to press.</li>
+      <li><strong>Open the file.</strong> Every card shows its reference number and date so you can quote it.</li>
+    </ol>
+  </section>
+</main>
+
+<footer id="contact">
+  <p><strong>Shikshaa Desk</strong> is a demo front end. Sample records are placeholders, not real notices. Always confirm with the official department website.</p>
+  <p>Help desk: help@example.org</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
